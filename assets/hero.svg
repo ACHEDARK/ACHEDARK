@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Christian Hurtado · Desarrollador Frontend interdimensional">
+  <defs>
+    <radialGradient id="space" cx="72%" cy="50%" r="80%">
+      <stop offset="0" stop-color="#1d0f3a"/>
+      <stop offset="0.55" stop-color="#10172A"/>
+      <stop offset="1" stop-color="#090B12"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#39FF14" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#39FF14" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#39FF14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vortex" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#E9FFD9"/>
+      <stop offset="0.25" stop-color="#8CFF5E"/>
+      <stop offset="0.7" stop-color="#39FF14"/>
+      <stop offset="1" stop-color="#087F23"/>
+    </radialGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#7027A0" opacity="0.35"/>
+    </pattern>
+    <clipPath id="portalClip"><circle cx="0" cy="0" r="118"/></clipPath>
+    <style>
+      .spin { animation: spin 9s linear infinite; transform-origin: 0 0; }
+      .spinR { animation: spin 14s linear infinite reverse; transform-origin: 0 0; }
+      .pulse { animation: pulse 3s ease-in-out infinite; transform-origin: 0 0; }
+      .twinkle { animation: twinkle 2.6s ease-in-out infinite; }
+      .t2 { animation-delay: .7s } .t3 { animation-delay: 1.4s } .t4 { animation-delay: 2s }
+      .float { animation: float 5s ease-in-out infinite; }
+      .glitchA { animation: glitchA 4s steps(1) infinite; }
+      .glitchB { animation: glitchB 4s steps(1) infinite; }
+      .scan { animation: scan 4.5s linear infinite; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      .type { animation: type 7s steps(38) infinite; }
+      .spark { animation: orbit 6s linear infinite; transform-origin: 0 0; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes pulse { 0%,100% { transform: scale(1); opacity: .9 } 50% { transform: scale(1.06); opacity: 1 } }
+      @keyframes twinkle { 0%,100% { opacity: .2 } 50% { opacity: 1 } }
+      @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+      @keyframes glitchA { 0%,92%,100% { transform: translate(0,0); opacity: 0 } 93% { transform: translate(-4px,1px); opacity: .85 } 95% { transform: translate(3px,-1px); opacity: .85 } 97% { opacity: 0 } }
+      @keyframes glitchB { 0%,92%,100% { transform: translate(0,0); opacity: 0 } 93% { transform: translate(4px,-1px); opacity: .85 } 95% { transform: translate(-3px,1px); opacity: .85 } 97% { opacity: 0 } }
+      @keyframes scan { from { transform: translateY(-20px) } to { transform: translateY(400px) } }
+      @keyframes blink { 50% { opacity: 0 } }
+      @keyframes type { 0% { width: 0 } 55%,85% { width: 520px } 100% { width: 0 } }
+      @keyframes orbit { to { transform: rotate(-360deg); } }
+      .name { font: 800 58px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1px; }
+      .kick { font: 700 15px 'Consolas', 'Courier New', monospace; letter-spacing: 4px; }
+      .sub { font: 600 22px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font: 600 17px 'Consolas', 'Courier New', monospace; }
+      .tiny { font: 700 11px 'Consolas', 'Courier New', monospace; letter-spacing: 2px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="380" rx="22" fill="url(#space)"/>
+  <rect width="1200" height="380" rx="22" fill="url(#dots)"/>
+
+  <!-- estrellas -->
+  <g fill="#F5F5F5">
+    <circle class="twinkle" cx="80" cy="40" r="1.6"/><circle class="twinkle t2" cx="210" cy="330" r="1.3"/>
+    <circle class="twinkle t3" cx="470" cy="35" r="1.8"/><circle class="twinkle t4" cx="640" cy="340" r="1.4"/>
+    <circle class="twinkle t2" cx="760" cy="60" r="1.5"/><circle class="twinkle" cx="1150" cy="45" r="1.7"/>
+    <circle class="twinkle t3" cx="1120" cy="330" r="1.3"/><circle class="twinkle t4" cx="560" cy="300" r="1.2"/>
+    <circle class="twinkle t2" cx="30" cy="250" r="1.4"/><circle class="twinkle t3" cx="980" cy="350" r="1.5"/>
+  </g>
+
+  <!-- marco de laboratorio -->
+  <g fill="none" stroke="#00CFFF" stroke-width="3" opacity="0.8">
+    <path d="M24 64 V24 H64"/><path d="M1136 24 H1176 V64"/>
+    <path d="M24 316 V356 H64"/><path d="M1176 316 V356 H1136"/>
+  </g>
+  <text x="44" y="352" class="tiny" fill="#00CFFF" opacity="0.7">LAB · DIMENSIÓN 000 · AMBATO, EC</text>
+  <text x="1156" y="352" class="tiny" fill="#00CFFF" opacity="0.7" text-anchor="end">PORTAL ESTABLE ●</text>
+
+  <!-- portal -->
+  <g transform="translate(925 190)">
+    <circle r="185" fill="url(#glow)" class="pulse"/>
+    <g clip-path="url(#portalClip)">
+      <circle r="118" fill="url(#vortex)"/>
+      <g class="spin" fill="none" stroke-linecap="round">
+        <path d="M0 -100 A100 100 0 0 1 86 50" stroke="#E9FFD9" stroke-width="7" opacity="0.7"/>
+        <path d="M0 -70 A70 70 0 0 1 60 35" stroke="#087F23" stroke-width="9" opacity="0.6"/>
+        <path d="M-86 -50 A100 100 0 0 1 0 -100" stroke="#B8FF9A" stroke-width="5" opacity="0.8"/>
+        <path d="M60 35 A70 70 0 0 1 -60 35" stroke="#E9FFD9" stroke-width="5" opacity="0.5"/>
+        <path d="M-60 35 A70 70 0 0 1 0 -70" stroke="#26c41a" stroke-width="8" opacity="0.7"/>
+        <path d="M0 -40 A40 40 0 0 1 35 20" stroke="#ffffff" stroke-width="5" opacity="0.7"/>
+        <path d="M-35 20 A40 40 0 0 1 0 -40" stroke="#087F23" stroke-width="6" opacity="0.6"/>
+        <path d="M86 50 A100 100 0 0 1 -86 50" stroke="#26c41a" stroke-width="6" opacity="0.6"/>
+      </g>
+      <g class="spin" fill="none" stroke-linecap="round" opacity="0.85">
+        <path d="M0 0 C 30 -10, 50 -40, 30 -80" stroke="#E9FFD9" stroke-width="4"/>
+        <path d="M0 0 C -10 30, -45 45, -85 25" stroke="#E9FFD9" stroke-width="4"/>
+        <path d="M0 0 C -25 -20, -30 -60, 5 -95" stroke="#087F23" stroke-width="5"/>
+        <path d="M0 0 C 25 20, 70 25, 95 -10" stroke="#087F23" stroke-width="5"/>
+      </g>
+      <circle r="18" fill="#F4FFEE" class="pulse"/>
+    </g>
+    <circle r="118" fill="none" stroke="#090B12" stroke-width="10"/>
+    <circle r="118" fill="none" stroke="#39FF14" stroke-width="5"/>
+    <g class="spinR" fill="#00CFFF">
+      <rect x="-3" y="-150" width="6" height="16" rx="2"/><rect x="-3" y="134" width="6" height="16" rx="2"/>
+      <rect x="134" y="-3" width="16" height="6" rx="2"/><rect x="-150" y="-3" width="16" height="6" rx="2"/>
+      <rect x="-3" y="-150" width="6" height="12" rx="2" transform="rotate(45)"/><rect x="-3" y="-150" width="6" height="12" rx="2" transform="rotate(135)"/>
+      <rect x="-3" y="-150" width="6" height="12" rx="2" transform="rotate(225)"/><rect x="-3" y="-150" width="6" height="12" rx="2" transform="rotate(315)"/>
+    </g>
+    <g class="spark"><circle cx="0" cy="-160" r="5" fill="#39FF14"/><circle cx="0" cy="160" r="3.5" fill="#B784FF"/></g>
+  </g>
+
+  <!-- esfera del dragón flotando (guiño del laboratorio) -->
+  <g transform="translate(745 300)"><g class="float">
+    <circle r="17" fill="#FF8A1E" stroke="#5a1d00" stroke-width="2.5"/>
+    <circle cx="-6" cy="-6" r="4" fill="#FFF3D6" opacity="0.9"/>
+    <path d="M0 -8 L2.4 -2.4 L8 -2.4 L3.5 1.2 L5.2 7 L0 3.6 L-5.2 7 L-3.5 1.2 L-8 -2.4 L-2.4 -2.4 Z" fill="#E0201A"/>
+  </g></g>
+
+  <!-- texto -->
+  <text x="64" y="104" class="kick" fill="#39FF14">&gt; DESARROLLADOR INTERDIMENSIONAL</text>
+  <g>
+    <text x="60" y="176" class="name glitchA" fill="#00CFFF">CHRISTIAN HURTADO</text>
+    <text x="60" y="176" class="name glitchB" fill="#B784FF">CHRISTIAN HURTADO</text>
+    <text x="60" y="176" class="name" fill="#F5F5F5" stroke="#090B12" stroke-width="2" paint-order="stroke">CHRISTIAN HURTADO</text>
+  </g>
+  <text x="62" y="216" class="sub" fill="#C9D3E8">Frontend · React · Next.js · TypeScript · 3D con Three.js</text>
+
+  <!-- línea de terminal que se escribe sola -->
+  <rect x="60" y="246" width="560" height="44" rx="10" fill="#090B12" stroke="#087F23" stroke-width="2"/>
+  <svg x="78" y="250" width="520" height="36">
+    <rect class="type" x="0" y="0" height="36" fill="none"/>
+    <clipPath id="typeClip"><rect class="type" x="0" y="0" height="36"/></clipPath>
+    <text x="0" y="24" class="mono" fill="#39FF14" clip-path="url(#typeClip)">$ portal --abrir ideas/ --destino producción</text>
+  </svg>
+  <rect x="604" y="256" width="9" height="22" fill="#39FF14" class="cursor"/>
+
+  <!-- línea de escaneo -->
+  <rect class="scan" x="0" y="0" width="1200" height="3" fill="#39FF14" opacity="0.08"/>
+</svg>

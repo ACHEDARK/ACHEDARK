@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Terminal del laboratorio con el perfil de Christian Hurtado">
+  <defs>
+    <style>
+      .m { font: 600 16px 'Consolas', 'Courier New', monospace; }
+      .h { font: 700 13px 'Consolas', 'Courier New', monospace; letter-spacing: 2px; }
+      .l { animation: show 14s linear infinite backwards; }
+      .l1 { animation-delay: .4s } .l2 { animation-delay: 1.2s } .l3 { animation-delay: 2s }
+      .l4 { animation-delay: 2.8s } .l5 { animation-delay: 3.6s } .l6 { animation-delay: 4.4s }
+      .l7 { animation-delay: 5.2s } .l8 { animation-delay: 6s } .l9 { animation-delay: 6.8s }
+      @keyframes show { 0% { opacity: 0 } 3% { opacity: 1 } 90% { opacity: 1 } 96%,100% { opacity: 0 } }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0 } }
+      .bar { animation: fill 14s ease-out infinite; transform-origin: 0 0; }
+      @keyframes fill { 0%,45% { transform: scaleX(0) } 60%,90% { transform: scaleX(1) } 100% { transform: scaleX(0) } }
+    </style>
+  </defs>
+  <rect width="900" height="330" rx="16" fill="#090B12"/>
+  <rect x="1" y="1" width="898" height="328" rx="15" fill="none" stroke="#7027A0" stroke-width="2"/>
+  <rect width="900" height="40" rx="16" fill="#10172A"/>
+  <rect y="24" width="900" height="16" fill="#10172A"/>
+  <circle cx="26" cy="20" r="7" fill="#FF5F57"/><circle cx="50" cy="20" r="7" fill="#FEBC2E"/><circle cx="74" cy="20" r="7" fill="#39FF14"/>
+  <text x="450" y="25" class="h" fill="#8C95B0" text-anchor="middle">christian@laboratorio: ~/multiverso</text>
+
+  <g class="m">
+    <text class="l l1" x="28" y="76" fill="#39FF14">$ <tspan fill="#F5F5F5">whoami</tspan></text>
+    <text class="l l2" x="28" y="102" fill="#C9D3E8">Christian Hurtado · Desarrollador Frontend · Ambato, Ecuador</text>
+    <text class="l l3" x="28" y="136" fill="#39FF14">$ <tspan fill="#F5F5F5">cat estado.json</tspan></text>
+    <text class="l l4" x="28" y="162" fill="#C9D3E8"><tspan fill="#00CFFF">estudios</tspan><tspan x="180">Ingeniería de Software · UTA (2022 – 2027)</tspan></text>
+    <text class="l l5" x="28" y="186" fill="#C9D3E8"><tspan fill="#00CFFF">especialidad</tspan><tspan x="180">React · Next.js · TypeScript · React Native · Three.js</tspan></text>
+    <text class="l l6" x="28" y="210" fill="#C9D3E8"><tspan fill="#00CFFF">dimensiones</tspan><tspan x="180">6 proyectos · 3 certificaciones · ES nativo / EN B1</tspan></text>
+    <text class="l l7" x="28" y="244" fill="#39FF14">$ <tspan fill="#F5F5F5">./portal --calibrar</tspan></text>
+    <g class="l l8">
+      <rect x="28" y="258" width="520" height="16" rx="8" fill="#10172A" stroke="#087F23"/>
+      <rect class="bar" x="28" y="258" width="520" height="16" rx="8" fill="#39FF14"/>
+      <text x="566" y="272" fill="#39FF14">portal estable ✔</text>
+    </g>
+    <text class="l l9" x="28" y="306" fill="#B784FF">» listo para el siguiente proyecto <tspan class="cursor" fill="#39FF14">█</tspan></text>
+  </g>
+</svg>
